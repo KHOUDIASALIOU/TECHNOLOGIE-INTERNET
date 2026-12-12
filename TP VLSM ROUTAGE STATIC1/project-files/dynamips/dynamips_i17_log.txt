@@ -1,0 +1,31 @@
+Dec 12 20:46:25.444 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 12 20:46:25.444 HYPERVISOR: Started on IP = localhost, TCP port = 61387.
+Dec 12 20:46:25.664 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 12 20:46:25.664 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips 
+Dec 12 20:46:25.664 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips
+Dec 12 20:46:25.664 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips\0d9f6946-01fe-4384-b665-469e00ea4927 
+Dec 12 20:46:25.664 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips\0d9f6946-01fe-4384-b665-469e00ea4927
+Dec 12 20:46:25.664 HYPERVISOR: exec_cmd: vm create R-DSTI 1 c3745 
+Dec 12 20:46:25.774 VM: VM R-DSTI created.
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DSTI 5007 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: c3745 get_mac_addr R-DSTI 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm set_disk0 R-DSTI 0 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm set_exec_area R-DSTI 64 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm set_ios R-DSTI C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: c3745 set_mac_addr R-DSTI c401.06e0.0000 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm set_nvram R-DSTI 256 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm set_ram R-DSTI 256 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm get_status R-DSTI 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm slot_add_binding R-DSTI 0 16 WIC-2T 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm get_status R-DSTI 
+Dec 12 20:46:25.784 HYPERVISOR: exec_cmd: vm slot_add_binding R-DSTI 0 32 WIC-2T 
+Dec 12 20:46:25.794 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DSTI 5007 
+Dec 12 20:46:33.331 HYPERVISOR: exec_cmd: nio create_udp udp-0bea7090-ec0e-4b67-88b6-b358105b57ee 10068 127.0.0.1 10069 
+Dec 12 20:46:34.754 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DSTI 0 0 udp-0bea7090-ec0e-4b67-88b6-b358105b57ee 
+Dec 12 20:46:34.754 HYPERVISOR: exec_cmd: vm get_status R-DSTI 
+Dec 12 20:46:36.818 HYPERVISOR: exec_cmd: nio create_udp udp-2412b0a7-6191-4dfb-a8e2-a34606dd7ece 10082 127.0.0.1 10083 
+Dec 12 20:46:36.818 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DSTI 0 16 udp-2412b0a7-6191-4dfb-a8e2-a34606dd7ece 
+Dec 12 20:46:36.818 HYPERVISOR: exec_cmd: vm get_status R-DSTI 
+Dec 12 20:46:36.973 HYPERVISOR: exec_cmd: nio create_udp udp-be2b9bf8-c577-48d0-9f45-9c03806e805c 10086 127.0.0.1 10087 
+Dec 12 20:46:37.031 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DSTI 0 17 udp-be2b9bf8-c577-48d0-9f45-9c03806e805c 
+Dec 12 20:46:37.031 HYPERVISOR: exec_cmd: vm get_status R-DSTI 

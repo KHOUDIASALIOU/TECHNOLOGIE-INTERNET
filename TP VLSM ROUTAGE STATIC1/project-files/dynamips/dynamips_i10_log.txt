@@ -1,0 +1,15 @@
+Dec 10 14:12:48.729 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 10 14:12:48.730 HYPERVISOR: Started on IP = localhost, TCP port = 50837.
+Dec 10 14:12:49.212 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 10 14:12:49.214 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips 
+Dec 10 14:12:49.215 GENERAL: working_dir=C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips
+Dec 10 14:12:49.215 HYPERVISOR: exec_cmd: ethsw create Switch3 
+Dec 10 14:15:00.022 HYPERVISOR: exec_cmd: nio create_udp udp-38dbcc20-57f8-4e9b-8b47-177e7c47d3dc 10017 127.0.0.1 10016 
+Dec 10 14:15:00.023 HYPERVISOR: exec_cmd: ethsw add_nio Switch3 udp-38dbcc20-57f8-4e9b-8b47-177e7c47d3dc 
+Dec 10 14:15:00.037 HYPERVISOR: exec_cmd: ethsw set_access_port Switch3 udp-38dbcc20-57f8-4e9b-8b47-177e7c47d3dc 1 
+Dec 10 14:15:25.518 HYPERVISOR: exec_cmd: nio create_udp udp-c288e411-f571-4897-8371-be56dc0bd448 10020 127.0.0.1 10021 
+Dec 10 14:15:25.518 HYPERVISOR: exec_cmd: ethsw add_nio Switch3 udp-c288e411-f571-4897-8371-be56dc0bd448 
+Dec 10 14:15:25.537 HYPERVISOR: exec_cmd: ethsw set_access_port Switch3 udp-c288e411-f571-4897-8371-be56dc0bd448 1 
+Dec 10 14:15:31.767 HYPERVISOR: exec_cmd: nio create_udp udp-93b07f62-efa5-4e49-9aab-285e1e542d7a 10022 127.0.0.1 10023 
+Dec 10 14:15:31.768 HYPERVISOR: exec_cmd: ethsw add_nio Switch3 udp-93b07f62-efa5-4e49-9aab-285e1e542d7a 
+Dec 10 14:15:31.785 HYPERVISOR: exec_cmd: ethsw set_access_port Switch3 udp-93b07f62-efa5-4e49-9aab-285e1e542d7a 1 

@@ -1,0 +1,50 @@
+Dec 10 14:12:24.657 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 10 14:12:24.657 HYPERVISOR: Started on IP = localhost, TCP port = 50807.
+Dec 10 14:12:25.130 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 10 14:12:25.131 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips 
+Dec 10 14:12:25.131 GENERAL: working_dir=C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips
+Dec 10 14:12:25.132 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips\cb0f14d8-d1d1-40e5-92ba-8a10e9eb3d04 
+Dec 10 14:12:25.132 GENERAL: working_dir=C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips\cb0f14d8-d1d1-40e5-92ba-8a10e9eb3d04
+Dec 10 14:12:25.132 HYPERVISOR: exec_cmd: vm create R3 3 c3745 
+Dec 10 14:12:25.172 VM: VM R3 created.
+Dec 10 14:12:25.173 HYPERVISOR: exec_cmd: vm set_con_tcp_port R3 5002 
+Dec 10 14:12:25.174 HYPERVISOR: exec_cmd: c3745 get_mac_addr R3 
+Dec 10 14:12:25.177 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 10 14:12:25.178 HYPERVISOR: exec_cmd: vm set_exec_area R3 64 
+Dec 10 14:12:25.180 HYPERVISOR: exec_cmd: vm set_ram R3 256 
+Dec 10 14:12:25.181 HYPERVISOR: exec_cmd: vm set_nvram R3 256 
+Dec 10 14:12:25.183 HYPERVISOR: exec_cmd: vm set_disk0 R3 0 
+Dec 10 14:12:25.187 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 10 14:12:25.188 HYPERVISOR: exec_cmd: vm slot_add_binding R3 0 16 WIC-2T 
+Dec 10 14:12:25.191 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 10 14:12:25.191 HYPERVISOR: exec_cmd: vm slot_add_binding R3 0 32 WIC-2T 
+Dec 10 14:12:25.335 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 10 14:12:40.301 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 10 14:14:22.962 HYPERVISOR: exec_cmd: nio create_udp udp-e106189f-a15c-48bd-81b7-4700d218f4c7 10006 127.0.0.1 10007 
+Dec 10 14:14:24.638 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 0 0 udp-e106189f-a15c-48bd-81b7-4700d218f4c7 
+Dec 10 14:14:24.638 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 10 14:15:43.056 HYPERVISOR: exec_cmd: nio create_udp udp-15de54ce-7bb1-45dc-b653-a2d8f4013deb 10026 127.0.0.1 10027 
+Dec 10 14:15:43.060 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 0 16 udp-15de54ce-7bb1-45dc-b653-a2d8f4013deb 
+Dec 10 14:15:43.061 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 10 14:15:59.981 HYPERVISOR: exec_cmd: nio create_udp udp-57a12682-bccf-4d41-a279-be8237c8d5c3 10040 127.0.0.1 10041 
+Dec 10 14:15:59.985 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R3 0 17 udp-57a12682-bccf-4d41-a279-be8237c8d5c3 
+Dec 10 14:15:59.985 HYPERVISOR: exec_cmd: vm get_status R3 
+Dec 10 14:16:58.526 HYPERVISOR: exec_cmd: vm set_ios R3 C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 10 14:16:58.527 HYPERVISOR: exec_cmd: vm rename R3 R-DGO 
+Dec 10 14:16:58.608 HYPERVISOR: exec_cmd: vm set_ios R-DGO C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 10 14:19:44.021 HYPERVISOR: exec_cmd: vm set_ghost_status R-DGO 2 
+Dec 10 14:19:44.030 HYPERVISOR: exec_cmd: vm set_ghost_file R-DGO C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips\c3745-ipvoice_ivs-mz.124-15.T7.image-256.ghost 
+Dec 10 14:19:44.031 HYPERVISOR: exec_cmd: vm get_status R-DGO 
+Dec 10 14:19:44.051 HYPERVISOR: exec_cmd: vm set_config R-DGO configs\i3_startup-config.cfg 
+Dec 10 14:19:44.053 HYPERVISOR: exec_cmd: vm start R-DGO 
+Dec 12 12:37:26.747 HYPERVISOR: exec_cmd: vm set_ghost_status R-DGO 2 
+Dec 12 12:37:26.757 HYPERVISOR: exec_cmd: vm set_ghost_file R-DGO C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips\c3745-ipvoice_ivs-mz.124-15.T7.image-256.ghost 
+Dec 12 12:37:26.757 HYPERVISOR: exec_cmd: vm get_status R-DGO 
+Dec 12 13:28:20.819 HYPERVISOR: exec_cmd: vm extract_config R-DGO 
+Dec 12 13:28:20.847 HYPERVISOR: exec_cmd: vm extract_config R-DGO 
+Dec 12 13:32:20.942 HYPERVISOR: exec_cmd: vm extract_config R-DGO 
+Dec 12 13:32:20.961 HYPERVISOR: exec_cmd: vm extract_config R-DGO 
+Dec 12 13:32:50.948 HYPERVISOR: exec_cmd: vm extract_config R-DGO 
+Dec 12 13:32:50.973 HYPERVISOR: exec_cmd: vm extract_config R-DGO 
+Dec 12 13:40:51.185 HYPERVISOR: exec_cmd: vm extract_config R-DGO 
+Dec 12 13:40:51.239 HYPERVISOR: exec_cmd: vm extract_config R-DGO 

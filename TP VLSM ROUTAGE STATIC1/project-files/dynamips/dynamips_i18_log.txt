@@ -1,0 +1,31 @@
+Dec 12 20:46:26.415 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 12 20:46:26.415 HYPERVISOR: Started on IP = localhost, TCP port = 61390.
+Dec 12 20:46:26.725 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 12 20:46:26.725 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips 
+Dec 12 20:46:26.725 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips
+Dec 12 20:46:26.735 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips\5cb5c503-af83-4b40-ab5b-c0e388b66d48 
+Dec 12 20:46:26.735 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips\5cb5c503-af83-4b40-ab5b-c0e388b66d48
+Dec 12 20:46:26.735 HYPERVISOR: exec_cmd: vm create R-DGAE 2 c3745 
+Dec 12 20:46:26.847 VM: VM R-DGAE created.
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DGAE 5009 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: c3745 get_mac_addr R-DGAE 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm set_disk0 R-DGAE 0 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm set_exec_area R-DGAE 64 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm set_ios R-DGAE C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: c3745 set_mac_addr R-DGAE c402.3e40.0000 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm set_nvram R-DGAE 256 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm set_ram R-DGAE 256 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm slot_add_binding R-DGAE 0 16 WIC-2T 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 20:46:26.847 HYPERVISOR: exec_cmd: vm slot_add_binding R-DGAE 0 32 WIC-2T 
+Dec 12 20:46:26.855 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DGAE 5009 
+Dec 12 20:46:34.864 HYPERVISOR: exec_cmd: nio create_udp udp-5e66dc10-da4d-4d8a-9122-4a2949790dcc 10072 127.0.0.1 10073 
+Dec 12 20:46:36.226 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGAE 0 0 udp-5e66dc10-da4d-4d8a-9122-4a2949790dcc 
+Dec 12 20:46:36.226 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 20:46:37.051 HYPERVISOR: exec_cmd: nio create_udp udp-39e271e3-e810-4ced-8e29-1e3621c93128 10088 127.0.0.1 10089 
+Dec 12 20:46:37.056 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGAE 0 16 udp-39e271e3-e810-4ced-8e29-1e3621c93128 
+Dec 12 20:46:37.056 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 20:46:37.182 HYPERVISOR: exec_cmd: nio create_udp udp-50a7b94c-91ee-435e-b7b8-3e9fb2dc2b8e 10092 127.0.0.1 10093 
+Dec 12 20:46:37.182 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGAE 0 17 udp-50a7b94c-91ee-435e-b7b8-3e9fb2dc2b8e 
+Dec 12 20:46:37.182 HYPERVISOR: exec_cmd: vm get_status R-DGAE 

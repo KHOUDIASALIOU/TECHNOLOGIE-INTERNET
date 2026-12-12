@@ -1,0 +1,56 @@
+Dec 12 14:25:57.465 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 12 14:25:57.465 HYPERVISOR: Started on IP = localhost, TCP port = 60078.
+Dec 12 14:25:57.795 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 12 14:25:57.795 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC\project-files\dynamips 
+Dec 12 14:25:57.795 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC\project-files\dynamips
+Dec 12 14:25:57.795 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC\project-files\dynamips\687b4016-1009-4821-817b-bd400c27a776 
+Dec 12 14:25:57.795 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC\project-files\dynamips\687b4016-1009-4821-817b-bd400c27a776
+Dec 12 14:25:57.795 HYPERVISOR: exec_cmd: vm create R-DGAE 2 c3745 
+Dec 12 14:25:57.925 VM: VM R-DGAE created.
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DGAE 5019 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: c3745 get_mac_addr R-DGAE 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: vm set_disk0 R-DGAE 0 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: vm set_exec_area R-DGAE 64 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: vm set_ios R-DGAE C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: c3745 set_mac_addr R-DGAE c402.3e40.0000 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: vm set_nvram R-DGAE 256 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: vm set_ram R-DGAE 256 
+Dec 12 14:25:57.925 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 14:25:57.935 HYPERVISOR: exec_cmd: vm slot_add_binding R-DGAE 0 16 WIC-2T 
+Dec 12 14:25:57.935 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 14:25:57.935 HYPERVISOR: exec_cmd: vm slot_add_binding R-DGAE 0 32 WIC-2T 
+Dec 12 14:25:57.935 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DGAE 5019 
+Dec 12 14:26:05.576 HYPERVISOR: exec_cmd: nio create_udp udp-8498016c-f0f7-4204-9634-f68a96ab1d3d 10018 127.0.0.1 10019 
+Dec 12 14:26:06.567 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGAE 0 0 udp-8498016c-f0f7-4204-9634-f68a96ab1d3d 
+Dec 12 14:26:06.576 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 14:26:06.937 HYPERVISOR: exec_cmd: nio create_udp udp-ef9688f1-033d-4174-b903-2da9d5d5d080 10034 127.0.0.1 10035 
+Dec 12 14:26:06.937 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGAE 0 16 udp-ef9688f1-033d-4174-b903-2da9d5d5d080 
+Dec 12 14:26:06.937 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 14:26:07.017 HYPERVISOR: exec_cmd: nio create_udp udp-8c7a714c-bd04-4fd3-aa84-037e60d69295 10038 127.0.0.1 10039 
+Dec 12 14:26:07.017 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGAE 0 17 udp-8c7a714c-bd04-4fd3-aa84-037e60d69295 
+Dec 12 14:26:07.017 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 14:32:26.876 HYPERVISOR: exec_cmd: vm create Ghost 0 c3745 
+Dec 12 14:32:26.876 VM: VM Ghost created.
+Dec 12 14:32:26.876 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 12 14:32:26.876 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Dec 12 14:32:26.876 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost D:\TP VLSM ROUTAGE STATIC\project-files\dynamips\c3745-ipvoice_ivs-mz.124-15.T7.image-256.ghost 
+Dec 12 14:32:26.876 HYPERVISOR: exec_cmd: vm set_ram Ghost 256 
+Dec 12 14:32:26.876 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Dec 12 14:32:26.925 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Dec 12 14:32:26.925 HYPERVISOR: exec_cmd: vm start Ghost 
+Dec 12 14:32:27.805 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Dec 12 14:32:27.805 HYPERVISOR: exec_cmd: vm stop Ghost 
+Dec 12 14:32:28.445 VM: VM Ghost shutdown.
+Dec 12 14:32:28.445 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Dec 12 14:32:28.455 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Dec 12 14:32:28.455 VM: VM Ghost destroyed.
+Dec 12 14:32:28.715 HYPERVISOR: exec_cmd: vm set_ghost_status R-DGAE 2 
+Dec 12 14:32:28.715 HYPERVISOR: exec_cmd: vm set_ghost_file R-DGAE D:\TP VLSM ROUTAGE STATIC\project-files\dynamips\c3745-ipvoice_ivs-mz.124-15.T7.image-256.ghost 
+Dec 12 14:32:28.715 HYPERVISOR: exec_cmd: vm get_status R-DGAE 
+Dec 12 14:32:28.745 HYPERVISOR: exec_cmd: vm set_config R-DGAE configs\i2_startup-config.cfg configs\i2_private-config.cfg 
+Dec 12 14:32:28.745 HYPERVISOR: exec_cmd: vm start R-DGAE 
+Dec 12 14:36:20.540 HYPERVISOR: exec_cmd: nio bind_filter udp-8c7a714c-bd04-4fd3-aa84-037e60d69295 2 capture 
+Dec 12 14:36:20.540 HYPERVISOR: exec_cmd: nio setup_filter udp-8c7a714c-bd04-4fd3-aa84-037e60d69295 2 c_hdlc D:\TP VLSM ROUTAGE STATIC\project-files\captures\R-DGAE_Serial01_to_R-DGO_Serial01.pcap 
+Dec 12 14:37:42.628 HYPERVISOR: exec_cmd: nio unbind_filter udp-8c7a714c-bd04-4fd3-aa84-037e60d69295 2 
+Dec 12 14:37:47.531 HYPERVISOR: exec_cmd: nio bind_filter udp-8c7a714c-bd04-4fd3-aa84-037e60d69295 2 capture 
+Dec 12 14:37:47.531 HYPERVISOR: exec_cmd: nio setup_filter udp-8c7a714c-bd04-4fd3-aa84-037e60d69295 2 c_hdlc D:\TP VLSM ROUTAGE STATIC\project-files\captures\R-DGAE_Serial01_to_R-DGO_Serial01.pcap 

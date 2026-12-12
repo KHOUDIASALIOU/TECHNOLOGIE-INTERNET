@@ -1,0 +1,31 @@
+Dec 12 20:46:27.467 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 12 20:46:27.477 HYPERVISOR: Started on IP = localhost, TCP port = 61393.
+Dec 12 20:46:27.767 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 12 20:46:27.767 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips 
+Dec 12 20:46:27.767 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips
+Dec 12 20:46:27.767 HYPERVISOR: exec_cmd: hypervisor working_dir D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips\822f08ea-4e6f-497d-8884-4ad68396206f 
+Dec 12 20:46:27.767 GENERAL: working_dir=D:\TP VLSM ROUTAGE STATIC1\project-files\dynamips\822f08ea-4e6f-497d-8884-4ad68396206f
+Dec 12 20:46:27.767 HYPERVISOR: exec_cmd: vm create R-DGO 3 c3745 
+Dec 12 20:46:27.867 VM: VM R-DGO created.
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DGO 5011 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: c3745 get_mac_addr R-DGO 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm set_disk0 R-DGO 0 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm set_exec_area R-DGO 64 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm set_ios R-DGO C:/Users/Expat-Electronic/GNS3/images/IOS/c3745-ipvoice_ivs-mz.124-15.T7.image 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: c3745 set_mac_addr R-DGO c403.30ec.0000 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm set_nvram R-DGO 256 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm set_ram R-DGO 256 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm get_status R-DGO 
+Dec 12 20:46:27.867 HYPERVISOR: exec_cmd: vm slot_add_binding R-DGO 0 16 WIC-2T 
+Dec 12 20:46:27.877 HYPERVISOR: exec_cmd: vm get_status R-DGO 
+Dec 12 20:46:27.877 HYPERVISOR: exec_cmd: vm slot_add_binding R-DGO 0 32 WIC-2T 
+Dec 12 20:46:27.877 HYPERVISOR: exec_cmd: vm set_con_tcp_port R-DGO 5011 
+Dec 12 20:46:31.376 HYPERVISOR: exec_cmd: nio create_udp udp-2bf11c6a-79c7-499c-91eb-9d814faa644e 10060 127.0.0.1 10061 
+Dec 12 20:46:32.816 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGO 0 0 udp-2bf11c6a-79c7-499c-91eb-9d814faa644e 
+Dec 12 20:46:32.816 HYPERVISOR: exec_cmd: vm get_status R-DGO 
+Dec 12 20:46:36.798 HYPERVISOR: exec_cmd: nio create_udp udp-56b67d45-5daa-4b84-928e-50397e5e3252 10080 127.0.0.1 10081 
+Dec 12 20:46:36.808 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGO 0 16 udp-56b67d45-5daa-4b84-928e-50397e5e3252 
+Dec 12 20:46:36.808 HYPERVISOR: exec_cmd: vm get_status R-DGO 
+Dec 12 20:46:37.202 HYPERVISOR: exec_cmd: nio create_udp udp-aac8bf33-6c76-49a0-8492-7a2dc0ff371c 10094 127.0.0.1 10095 
+Dec 12 20:46:37.210 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R-DGO 0 17 udp-aac8bf33-6c76-49a0-8492-7a2dc0ff371c 
+Dec 12 20:46:37.222 HYPERVISOR: exec_cmd: vm get_status R-DGO 

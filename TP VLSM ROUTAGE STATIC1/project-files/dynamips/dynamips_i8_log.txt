@@ -1,0 +1,21 @@
+Dec 10 14:12:44.361 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Dec 10 14:12:44.361 HYPERVISOR: Started on IP = localhost, TCP port = 50824.
+Dec 10 14:12:44.842 HYPERVISOR: exec_cmd: hypervisor version 
+Dec 10 14:12:44.843 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips 
+Dec 10 14:12:44.845 GENERAL: working_dir=C:\Users\Expat-Electronic\GNS3\projects\VLSM ROUTAGE STATIC\project-files\dynamips
+Dec 10 14:12:44.846 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Dec 10 14:14:30.877 HYPERVISOR: exec_cmd: nio create_udp udp-4f471720-52f4-445f-a8fc-a849716aa0c2 10009 127.0.0.1 10008 
+Dec 10 14:14:30.878 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-4f471720-52f4-445f-a8fc-a849716aa0c2 
+Dec 10 14:14:30.880 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-4f471720-52f4-445f-a8fc-a849716aa0c2 1 
+Dec 10 14:14:36.967 HYPERVISOR: exec_cmd: nio create_udp udp-4d76ccc7-5127-4f57-ac3c-8c8b0835f715 10010 127.0.0.1 10011 
+Dec 10 14:14:36.967 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-4d76ccc7-5127-4f57-ac3c-8c8b0835f715 
+Dec 10 14:14:36.974 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-4d76ccc7-5127-4f57-ac3c-8c8b0835f715 1 
+Dec 10 14:14:43.024 HYPERVISOR: exec_cmd: nio create_udp udp-2c81027a-3d95-4cc2-bd07-5d7908ca8187 10012 127.0.0.1 10013 
+Dec 10 14:14:43.025 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-2c81027a-3d95-4cc2-bd07-5d7908ca8187 
+Dec 10 14:14:43.050 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-2c81027a-3d95-4cc2-bd07-5d7908ca8187 1 
+Dec 12 12:28:56.839 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-4f471720-52f4-445f-a8fc-a849716aa0c2 1 
+Dec 12 12:28:56.839 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-4d76ccc7-5127-4f57-ac3c-8c8b0835f715 1 
+Dec 12 12:28:56.839 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-2c81027a-3d95-4cc2-bd07-5d7908ca8187 1 
+Dec 12 12:29:06.435 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-4f471720-52f4-445f-a8fc-a849716aa0c2 1 
+Dec 12 12:29:06.435 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-4d76ccc7-5127-4f57-ac3c-8c8b0835f715 1 
+Dec 12 12:29:06.437 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-2c81027a-3d95-4cc2-bd07-5d7908ca8187 1 
